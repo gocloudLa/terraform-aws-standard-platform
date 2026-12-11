@@ -20,7 +20,7 @@ module "wrapper_batch" {
 
 module "wrapper_ecs" {
   source  = "gocloudLa/wrapper-ecs/aws"
-  version = "1.0.3"
+  version = "1.1.0"
 
   metadata = var.metadata
 
@@ -70,7 +70,7 @@ module "wrapper_documentdb" {
 
 module "wrapper_rds" {
   source  = "gocloudLa/wrapper-rds/aws"
-  version = "1.5.0"
+  version = "1.6.0"
 
   metadata = var.metadata
 
