@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.0](https://github.com/gocloudLa/terraform-aws-standard-platform/compare/v1.14.0...v1.15.0) (2026-12-15)
+
+
+### Features
+
+* **foundation/project:** update github runner, ecs cluster & rds modules version ([#168](https://github.com/gocloudLa/terraform-aws-standard-platform/issues/168)) ([09fa372](https://github.com/gocloudLa/terraform-aws-standard-platform/commit/09fa3721541ea26647e7c9bfcd3212226a1c42b1))
+
 ## [1.14.0](https://github.com/gocloudLa/terraform-aws-standard-platform/compare/v1.13.0...v1.14.0) (2026-11-03)
 
 
