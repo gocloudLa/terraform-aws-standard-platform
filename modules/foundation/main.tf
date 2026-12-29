@@ -57,7 +57,7 @@ module "wrapper_aws_backup" {
 
 module "wrapper_ses" {
   source  = "gocloudLa/wrapper-ses/aws"
-  version = "1.0.0"
+  version = "1.1.0"
 
   metadata = var.metadata
 
@@ -68,7 +68,7 @@ module "wrapper_ses" {
 
 module "wrapper_pritunl" {
   source  = "gocloudLa/wrapper-pritunl/aws"
-  version = "1.1.0"
+  version = "1.1.1"
 
   metadata = var.metadata
 
