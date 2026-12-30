@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.16.0](https://github.com/gocloudLa/terraform-aws-standard-platform/compare/v1.15.0...v1.16.0) (2026-12-30)
+
+
+### Features
+
+* **foundation/wrapper-ses:** (1.0.0→1.1.0) add events loggin for cloudwatch logs ([#173](https://github.com/gocloudLa/terraform-aws-standard-platform/issues/173)) ([c306bcc](https://github.com/gocloudLa/terraform-aws-standard-platform/commit/c306bcc00c6375380412037734fe2eda655feb31))
+
+
+### Bug Fixes
+
+* **foundation/wrapper-notifications:** (1.4.2→1.4.3) add sns subscription ingored message ([#171](https://github.com/gocloudLa/terraform-aws-standard-platform/issues/171)) ([4f0edc6](https://github.com/gocloudLa/terraform-aws-standard-platform/commit/4f0edc6f465c6c7ed07f8dde5658b41a81d7bb00))
+* **foundation/wrapper-pritunl:** (1.1.0→1.1.1) change user data for mongo uri & change sg port to 19999 ([#172](https://github.com/gocloudLa/terraform-aws-standard-platform/issues/172)) ([05f095b](https://github.com/gocloudLa/terraform-aws-standard-platform/commit/05f095b074e3c3fd7d205942fa7945ed99ed1d98))
+
 ## [1.15.0](https://github.com/gocloudLa/terraform-aws-standard-platform/compare/v1.14.0...v1.15.0) (2026-12-15)
 
 
